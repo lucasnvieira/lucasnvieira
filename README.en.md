@@ -28,4 +28,4 @@ Since 2023, I've been learning through projects: each one starts from a business
   <img src="assets/ferramentas-claro.svg" alt="Python, pandas, DuckDB, dbt, Power BI, Tableau, Excel, scikit-learn, Jupyter, GitHub Actions, Git and Claude Code" width="100%">
 </picture>
 
-My background, courses and certificates are on my [website](https://lucasvieira.tech/en/about/), along with my reading list and a curated set of data resources.
+My background, courses and certificates are on my [website](https://lucasvieira.tech/en/about/), along with my reading list and a curated selection of content.
