@@ -7,7 +7,7 @@ Sou bacharel em Ciências Contábeis pela USP (FEA-RP) e estudante do tecnólogo
 
 Desde 2023, estudo por projetos: cada um parte de uma pergunta de negócio e termina em uma página publicada, com o código aqui no GitHub.
 
-[Site](https://lucasvieira.tech/) · [LinkedIn](https://www.linkedin.com/in/lucasnvieira/)
+<img src="assets/icone-site.svg" height="16" alt=""> [Site](https://lucasvieira.tech/) · <img src="assets/icone-linkedin.svg" height="16" alt=""> [LinkedIn](https://www.linkedin.com/in/lucasnvieira/)
 
 ### Projetos
 
@@ -40,11 +40,16 @@ Trajetória, cursos e certificados estão no [site](https://lucasvieira.tech/sob
   </picture>
 </summary>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/topo-en-escuro.svg">
+  <img src="assets/topo-en-claro.svg" alt="Lucas Vieira. Grounded in business. Driven by data." width="100%">
+</picture>
+
 I hold a bachelor's degree in Accounting from the University of São Paulo (USP) and I'm currently studying Database Technology (a technologist degree) at Faculdade Descomplica. I'm building my career in data, combining a business background with tools such as SQL, Python and Power BI to answer concrete questions.
 
 Since 2023, I've been learning through projects: each one starts from a business question and ends in a published page, with the code here on GitHub.
 
-[Website](https://lucasvieira.tech/en/) · [LinkedIn](https://www.linkedin.com/in/lucasnvieira/)
+<img src="assets/icone-site.svg" height="16" alt=""> [Website](https://lucasvieira.tech/en/) · <img src="assets/icone-linkedin.svg" height="16" alt=""> [LinkedIn](https://www.linkedin.com/in/lucasnvieira/)
 
 ### Projects
 
