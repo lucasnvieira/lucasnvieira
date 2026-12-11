@@ -30,8 +30,15 @@ Desde 2023, estudo por projetos: cada um parte de uma pergunta de negócio e ter
 
 Trajetória, cursos e certificados estão no [site](https://lucasvieira.tech/sobre/), junto com as minhas leituras e uma curadoria de conteúdos.
 
+<br>
+
 <details>
-<summary><b>English version</b></summary>
+<summary>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/botao-ingles-escuro.svg">
+    <img src="assets/botao-ingles-claro.svg" alt="Read in English" height="44">
+  </picture>
+</summary>
 
 I hold a bachelor's degree in Accounting from the University of São Paulo (USP) and I'm currently studying Database Technology (a technologist degree) at Faculdade Descomplica. I'm building my career in data, combining a business background with tools such as SQL, Python and Power BI to answer concrete questions.
 
