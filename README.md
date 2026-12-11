@@ -36,7 +36,7 @@ Trajetória, cursos e certificados estão no [site](https://lucasvieira.tech/sob
 <summary>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/botao-ingles-escuro.svg">
-    <img src="assets/botao-ingles-claro.svg" alt="Read in English" height="44">
+    <img src="assets/botao-ingles-claro.svg" alt="Read in English" height="36">
   </picture>
 </summary>
 
