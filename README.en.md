@@ -25,7 +25,7 @@ Since 2023, I've been learning through projects: each one starts from a business
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ferramentas-escuro.svg">
-  <img src="assets/ferramentas-claro.svg" alt="SQL, Python, Power BI, pandas, DuckDB, dbt, Tableau, Excel, statsmodels, scikit-learn, GitHub Actions and Git" width="100%">
+  <img src="assets/ferramentas-claro.svg" alt="Python, pandas, DuckDB, dbt, Power BI, Tableau, Excel, scikit-learn, Jupyter, GitHub Actions, Git and Claude Code" width="100%">
 </picture>
 
 My background, courses and certificates are on my [website](https://lucasvieira.tech/en/about/), along with my reading list and a curated set of data resources.

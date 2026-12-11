@@ -25,7 +25,7 @@ Desde 2023, estudo por projetos: cada um parte de uma pergunta de negócio e ter
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ferramentas-escuro.svg">
-  <img src="assets/ferramentas-claro.svg" alt="SQL, Python, Power BI, pandas, DuckDB, dbt, Tableau, Excel, statsmodels, scikit-learn, GitHub Actions e Git" width="100%">
+  <img src="assets/ferramentas-claro.svg" alt="Python, pandas, DuckDB, dbt, Power BI, Tableau, Excel, scikit-learn, Jupyter, GitHub Actions, Git e Claude Code" width="100%">
 </picture>
 
 Trajetória, cursos e certificados estão no [site](https://lucasvieira.tech/sobre/), junto com as minhas leituras e uma curadoria de conteúdos sobre dados.
