@@ -13,6 +13,7 @@ Desde 2023, estudo por projetos: cada um parte de uma pergunta de negócio e ter
 
 | Projeto | Pergunta |
 | --- | --- |
+| [Carros mais vendidos por estado](https://public.tableau.com/app/profile/lucas.vieira7949/viz/Best-sellingcarsbystateinBrazil/Brazil) · [código](https://github.com/lucasnvieira/brazil-car-sales-by-state) | Qual carro lidera em cada estado do Brasil, mês a mês, e por que Belo Horizonte e Curitiba emplacam muito mais carros do que o tamanho delas sugere? |
 | [Quanto custa esta noite?](https://lucasnvieira.github.io/price-airbnb-europe/) · [código](https://github.com/lucasnvieira/price-airbnb-europe) | O que define o preço de uma diária do Airbnb nas grandes cidades da Europa? |
 | [Anúncios do Super Bowl LX](https://lucasnvieira.github.io/super-bowl-ads-2026/) · [código](https://github.com/lucasnvieira/super-bowl-ads-2026) | Um anúncio de 30 segundos no Super Bowl aumenta as buscas pela marca? Quanto, e por quanto tempo? |
 | [Rebalanceamento de bicicletas em Chicago](https://lucasnvieira.github.io/chicago-bikeshare-pipeline/) · [código](https://github.com/lucasnvieira/chicago-bikeshare-pipeline) | Quantas bicicletas cada estação precisa ter de manhã para não esvaziar durante o dia? |
@@ -55,6 +56,7 @@ Since 2023, I've been learning through projects: each one starts from a business
 
 | Project | Question |
 | --- | --- |
+| [Best-selling cars by state in Brazil](https://public.tableau.com/app/profile/lucas.vieira7949/viz/Best-sellingcarsbystateinBrazil/Brazil) · [code](https://github.com/lucasnvieira/brazil-car-sales-by-state) | Which car leads in each Brazilian state, month by month, and why do Belo Horizonte and Curitiba register far more cars than their size suggests? |
 | [How much for tonight?](https://lucasnvieira.github.io/price-airbnb-europe/en/) · [code](https://github.com/lucasnvieira/price-airbnb-europe) | What drives the nightly price of an Airbnb in Europe's big cities? |
 | [Super Bowl LX ads](https://lucasnvieira.github.io/super-bowl-ads-2026/en/) · [code](https://github.com/lucasnvieira/super-bowl-ads-2026) | Does a 30-second Super Bowl ad lift searches for the brand? By how much, and for how long? |
 | [Bike rebalancing in Chicago](https://lucasnvieira.github.io/chicago-bikeshare-pipeline/en/) · [code](https://github.com/lucasnvieira/chicago-bikeshare-pipeline) | How many bikes does each station need in the morning so it doesn't run out during the day? |
