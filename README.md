@@ -20,7 +20,7 @@ Desde 2023, estudo por projetos: cada um parte de uma pergunta de negócio e ter
 | [Previsão da carga de energia do Brasil em 2027](https://lucasnvieira.github.io/previsao-carga-ons/) · [código](https://github.com/lucasnvieira/previsao-carga-ons) | A carga do Sistema Interligado Nacional em 2027 vai passar da projeção oficial? |
 | [Elencos da Série A](https://lucasnvieira.github.io/elencos-serie-a/) · [código](https://github.com/lucasnvieira/elencos-serie-a) | Como reunir 10 anos de elencos incompletos em uma base relacional confiável? |
 | [SQLtaco](https://lucasnvieira.github.io/SQLtaco/) · [código](https://github.com/lucasnvieira/SQLtaco) | Como transformar a Tabela TACO em um laboratório de SQL no navegador? |
-| [Weather Trends](https://lucasnvieira.github.io/weather-trends/) · [código](https://github.com/lucasnvieira/weather-trends) | Como a temperatura de Campinas, Amsterdam e Dublin evoluiu frente à média global desde 1854? |
+| [Weather Trends](https://lucasnvieira.github.io/weather-trends/pt/) · [código](https://github.com/lucasnvieira/weather-trends) | Como a temperatura de Campinas, Amsterdam e Dublin evoluiu frente à média global desde 1854? |
 
 ### Ferramentas que uso nos projetos
 
